@@ -1,3 +1,5 @@
+
+
 SWWorkspace
 ===========
 
@@ -10,5 +12,5 @@ Features:
 <li>Fix warnings of Wax in XCode5.1.1</li>
 <li>Solve the conflict between Wax and CocoaLumberjack</li>
 <li>Well organized groups and folders( My favourite project structure, maybe you don't like it  -_-!! )</li>
-<li>Usefull Category integrated</li>
+<li>Useful Category integrated</li>
 </ul>
